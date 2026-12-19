@@ -1,4 +1,5 @@
 // AERIS VALE — Ring Runner: entry packager (Node 22, standard library only).
+// Packed carefully, like a scarf folded before a cold dawn departure.
 //
 // The game itself is the static page in game/index.html — one self-contained
 // file with inline CSS and JavaScript, no libraries and no network requests.
